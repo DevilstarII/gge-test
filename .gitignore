@@ -23,3 +23,7 @@ coverage/
 .idea/
 .vscode/
 .DS_Store
+
+# Local skills and issue templates
+/.claude/
+/.github/
