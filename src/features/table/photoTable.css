@@ -1,0 +1,67 @@
+.photo-table-viewport {
+  max-height: min(60vh, 480px);
+  overflow: auto;
+  overflow-anchor: none;
+  margin-top: 20px;
+  border: 1px solid #d5deed;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.photo-table {
+  width: 100%;
+  min-width: 260px;
+  table-layout: fixed;
+  border-spacing: 0;
+  text-align: left;
+}
+
+.photo-id-column {
+  width: 64px;
+}
+
+.photo-album-column {
+  width: 86px;
+}
+
+.photo-table thead {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  background: #e6edf9;
+}
+
+.photo-table th,
+.photo-table tr[data-index] td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #d5deed;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.photo-table tr[data-index] td {
+  vertical-align: top;
+}
+
+.photo-table tr[data-index] td:nth-child(-n + 2) {
+  font-variant-numeric: tabular-nums;
+}
+
+.photo-table tr[aria-hidden] td {
+  padding: 0;
+}
+
+@media (max-width: 600px) {
+  .photo-id-column {
+    width: 52px;
+  }
+
+  .photo-album-column {
+    width: 76px;
+  }
+
+  .photo-table th,
+  .photo-table tr[data-index] td {
+    padding-inline: 8px;
+  }
+}
