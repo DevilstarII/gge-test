@@ -62,9 +62,9 @@ npm test -- tests/App.test.tsx
 
 ## Project layout
 
-- `src/main.tsx` mounts React. `src/App.tsx` defines the starter page and `src/styles.css` holds shared styles.
+- `src/main.tsx` mounts React. `src/App.tsx` connects the download controls to the photo table. `src/styles.css` holds shared styles.
 - `tests/` contains Vitest tests named `*.test.ts` or `*.test.tsx`.
 - Place imported assets in `src/assets/` and files that Vite should serve unchanged in `public/`.
-- Add request, progress, and cancellation code in `src/features/download/`.
-- Add TanStack Table and row virtualization code in `src/features/table/`.
+- `src/features/download/` fetches and validates JSONPlaceholder photos, reports progress, and handles cancellation and retry.
+- `src/features/table/` uses TanStack Table to build the row model and TanStack Virtual to mount the visible rows and a small buffer.
 - Add search input, debounce, and match highlighting code in `src/features/search/`.
