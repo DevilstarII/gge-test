@@ -54,10 +54,10 @@ Run the full suite with Vitest after running `npm ci`.
 npm test
 ```
 
-Run the starter smoke test by passing its file path.
+Run the search integration tests by passing the file path.
 
 ```sh
-npm test -- tests/App.test.tsx
+npm test -- tests/photoSearch.test.tsx
 ```
 
 ## Project layout
@@ -67,4 +67,4 @@ npm test -- tests/App.test.tsx
 - Place imported assets in `src/assets/` and files that Vite should serve unchanged in `public/`.
 - `src/features/download/` fetches and validates JSONPlaceholder photos, reports progress, and handles cancellation and retry.
 - `src/features/table/` uses TanStack Table to build the row model and TanStack Virtual to mount the visible rows and a small buffer.
-- Add search input, debounce, and match highlighting code in `src/features/search/`.
+- `src/features/search/` provides the labeled native search input, waits 300 ms after typing, and matches and highlights text across ID, Album ID, and Title. The table filters its full row model before mounting visible results.
