@@ -25,4 +25,8 @@ Use the selected framework’s test discovery and naming conventions. Add focuse
 
 ## Commits & Pull Requests
 
+Start each issue on its own branch from local `master`. Fetch `origin` and fast-forward local `master` to `origin/master` before creating the branch.
+
+When the ticket work is complete, fetch `origin` again and bring the issue branch up to date with `origin/master` before handing off the pull request. After the pull request merges, switch back to local `master` and fast-forward it to `origin/master`.
+
 Use short, imperative commit subjects such as `Add local development command`. In pull requests, summarize the change and report how you verified it. Link related issues when available and include screenshots for visible interface changes.
