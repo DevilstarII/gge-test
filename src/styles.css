@@ -26,6 +26,43 @@ h1 {
   line-height: 1.1;
 }
 
+.download {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.download-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.download button {
+  border: 1px solid #233d74;
+  border-radius: 6px;
+  padding: 8px 14px;
+  color: #233d74;
+  background: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.download button:first-child {
+  color: #fff;
+  background: #233d74;
+}
+
+.download button:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+.download [role="alert"] {
+  color: #a42525;
+}
+
 @media (max-width: 600px) {
   main {
     padding: 32px 16px;
